@@ -17,7 +17,7 @@ services:
     depends_on:
       - osticket_mysql
     ports:
-      - "8080:80"
+      - "8090:80"
     environment:
       MYSQL_HOST: osticket_mysql
       MYSQL_USER: osticket
